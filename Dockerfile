@@ -3,7 +3,7 @@
 # Author: Amin Davodian (Mohammadamin Davodian)
 # Date: 2025-10-25
 
-FROM python:3.10-slim
+FROM python:3.14-slim
 
 LABEL maintainer="Amin Davodian <your-email@example.com>"
 LABEL description="Gemini Image Bot - AI-powered image generation for Telegram"
