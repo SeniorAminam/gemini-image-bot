@@ -23,7 +23,7 @@ pydantic-settings==2.5.2
 
 # Utilities
 python-dateutil==2.9.0
-pytz==2024.2
+pytz==2025.2
 
 # Logging & Monitoring
 loguru==0.7.2
