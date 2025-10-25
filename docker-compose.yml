@@ -1,0 +1,49 @@
+# Gemini Image Bot - Docker Compose Configuration
+# Project: Gemini Image Bot (Nano Banana)
+# Author: Amin Davodian (Mohammadamin Davodian)
+# Date: 2025-10-25
+
+version: '3.8'
+
+services:
+  gemini-bot:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: gemini-image-bot
+    restart: unless-stopped
+    
+    # Environment variables from .env file
+    env_file:
+      - .env
+    
+    # Volumes for persistent data
+    volumes:
+      - ./logs:/app/logs
+      - ./gemini_bot.db:/app/gemini_bot.db
+      - ./generated_images:/app/generated_images
+    
+    # Logging configuration
+    logging:
+      driver: "json-file"
+      options:
+        max-size: "10m"
+        max-file: "3"
+    
+    # Resource limits
+    deploy:
+      resources:
+        limits:
+          cpus: '1.0'
+          memory: 512M
+        reservations:
+          cpus: '0.5'
+          memory: 256M
+    
+    # Network
+    networks:
+      - bot-network
+
+networks:
+  bot-network:
+    driver: bridge

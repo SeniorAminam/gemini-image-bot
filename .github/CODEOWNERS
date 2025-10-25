@@ -1,0 +1,39 @@
+# Gemini Image Bot - Code Owners
+# These owners will be the default owners for everything in the repo.
+# Unless a later match takes precedence, they will be requested for
+# review when someone opens a pull request.
+
+# Default owner for everything
+* @amindavodian
+
+# Python code
+*.py @amindavodian
+src/** @amindavodian
+tests/** @amindavodian
+
+# Documentation
+*.md @amindavodian
+docs/** @amindavodian
+
+# Configuration files
+*.yml @amindavodian
+*.yaml @amindavodian
+*.toml @amindavodian
+.env.example @amindavodian
+
+# Docker files
+Dockerfile @amindavodian
+docker-compose.yml @amindavodian
+
+# GitHub Actions
+.github/workflows/** @amindavodian
+
+# Database
+src/database/** @amindavodian
+
+# Bot handlers
+src/bot/handlers/** @amindavodian
+
+# Security sensitive files
+.github/SECURITY.md @amindavodian
+requirements.txt @amindavodian

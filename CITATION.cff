@@ -1,0 +1,41 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "Gemini Image Bot (Nano Banana)"
+abstract: "A powerful Telegram bot for AI-powered image generation, editing, and composition using Google's Gemini 2.5 Flash Image model."
+version: 1.0.0
+date-released: 2025-10-25
+license: MIT
+repository-code: "https://github.com/amindavodian/gemini-image-bot"
+url: "https://github.com/amindavodian/gemini-image-bot"
+keywords:
+  - telegram-bot
+  - image-generation
+  - ai
+  - gemini-api
+  - python
+  - aiogram
+  - machine-learning
+  - computer-vision
+authors:
+  - family-names: "Davodian"
+    given-names: "Mohammadamin"
+    alias: "Amin Davodian"
+    email: "your-email@example.com"
+    orcid: "https://orcid.org/0000-0000-0000-0000"
+    affiliation: "Independent Developer"
+identifiers:
+  - type: url
+    value: "https://github.com/amindavodian/gemini-image-bot"
+    description: "GitHub Repository"
+references:
+  - type: software
+    title: "Aiogram"
+    authors:
+      - name: "Alex Root Junior"
+    repository-code: "https://github.com/aiogram/aiogram"
+  - type: software
+    title: "Google Gemini API"
+    authors:
+      - name: "Google"
+    url: "https://ai.google.dev/"
