@@ -10,7 +10,7 @@ aiohttp==3.10.5
 # Database
 sqlalchemy==2.0.35
 aiosqlite==0.20.0
-alembic==1.13.3
+alembic==1.17.0
 
 # Google Gemini API
 google-genai==0.3.3
